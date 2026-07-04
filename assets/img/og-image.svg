@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="富士アクシス株式会社 Fuji Axis Ltd.">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11132a"/>
+      <stop offset="0.5" stop-color="#1b2238"/>
+      <stop offset="1" stop-color="#2b2f3a"/>
+    </linearGradient>
+    <radialGradient id="og-bloom" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#7a5bd0" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#1d1c71" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#1d1c71" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="og-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="og-mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a6dff"/>
+      <stop offset="1" stop-color="#1d1c71"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <rect width="1200" height="630" fill="url(#og-grid)"/>
+  <rect width="1200" height="630" fill="url(#og-bloom)"/>
+
+  <!-- node lattice accent -->
+  <g stroke="#8a6dff" stroke-opacity="0.4" fill="none" stroke-width="1.2">
+    <path d="M880 120 L980 120 L1040 180 L1120 180"/>
+    <path d="M940 240 L1040 180"/>
+    <path d="M980 120 L980 60"/>
+  </g>
+  <g fill="#1b2238" stroke="#8a6dff" stroke-width="1.4">
+    <circle cx="880" cy="120" r="5"/><circle cx="980" cy="120" r="5"/>
+    <circle cx="1040" cy="180" r="5"/><circle cx="940" cy="240" r="4.5"/>
+  </g>
+
+  <!-- logo mark -->
+  <g transform="translate(96 66) scale(0.1693)">
+    <g transform="translate(0,1024) scale(0.1,-0.1)" fill="url(#og-mark)">
+      <path d="M6191 7948 c-50 -180 -145 -462 -211 -628 -72 -181 -157 -375 -222 -504 -74 -147 -190 -354 -275 -490 -106 -169 -207 -316 -338 -491 -226 -300 -484 -596 -760 -869 -184 -183 -340 -324 -505 -458 -222 -180 -525 -393 -767 -539 -172 -104 -409 -230 -598 -318 -93 -43 -244 -108 -335 -144 -392 -155 -835 -273 -1200 -321 -63 -8 -193 -20 -288 -27 l-172 -12 2 -161 3 -161 7223 -3 7222 -2 -2 176 -3 176 -85 25 c-167 48 -428 136 -635 215 -115 44 -307 123 -425 175 -242 108 -571 270 -758 375 -69 38 -173 99 -231 135 -162 100 -365 237 -476 322 l-100 76 -1998 5 -1997 5 87 140 c133 216 269 462 420 761 l138 274 1068 0 1069 0 -34 44 c-18 24 -73 97 -122 162 -116 152 -249 351 -361 539 -98 164 -254 464 -336 645 -122 271 -238 589 -315 863 l-38 137 -1806 0 -1805 0 -34 -122z m3119 -1255 c-101 -265 -159 -408 -292 -721 -67 -156 -126 -286 -132 -288 -6 -2 -545 -3 -1197 -2 l-1186 3 69 120 c143 245 309 617 419 937 l44 128 1172 0 1171 0 -68 -177z m-1086 -2225 c-26 -45 -162 -231 -239 -328 -118 -149 -196 -235 -303 -338 -158 -152 -301 -258 -462 -345 -140 -76 -264 -120 -465 -169 -37 -8 -408 -13 -1412 -17 -748 -3 -1359 -3 -1357 1 2 3 35 23 72 44 106 59 396 241 522 327 161 111 354 258 506 384 71 59 208 185 304 280 l175 172 1333 1 c1064 0 1332 -3 1326 -12z"/>
+    </g>
+  </g>
+
+  <!-- copy -->
+  <text x="96" y="330" fill="#ffffff" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif" font-size="76" font-weight="700" letter-spacing="2">素材技術を、製品に</text>
+  <text x="96" y="424" fill="#ffffff" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif" font-size="76" font-weight="700" letter-spacing="2">採用される提案へ。</text>
+
+  <text x="96" y="500" fill="#c9c4e8" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif" font-size="30" font-weight="500" letter-spacing="1">電子機器・デバイス領域のテクニカルコンサルティング</text>
+
+  <!-- footer brand bar -->
+  <rect x="0" y="556" width="1200" height="74" fill="#0d0f22" fill-opacity="0.6"/>
+  <text x="96" y="603" fill="#ffffff" font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif" font-size="30" font-weight="700">富士アクシス株式会社</text>
+  <text x="1104" y="603" text-anchor="end" fill="#9a93c4" font-family="'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="500" letter-spacing="3">FUJI AXIS LTD.</text>
+</svg>

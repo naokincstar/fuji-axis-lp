@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" role="img" aria-label="代表者ポートレート（プレースホルダー）" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="repBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23252e"/>
+      <stop offset="1" stop-color="#191b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="400" fill="url(#repBg)"/>
+  <!-- drafting grid -->
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 80H320M0 160H320M0 240H320M0 320H320"/>
+    <path d="M64 0V400M128 0V400M192 0V400M256 0V400"/>
+  </g>
+  <!-- figure silhouette -->
+  <g transform="translate(160 232)" fill="#3c3f4d">
+    <circle cx="0" cy="-72" r="45"/>
+    <path d="M-102 152 C-102 62 -57 16 0 16 C57 16 102 62 102 152 Z"/>
+  </g>
+  <!-- datum axis accent -->
+  <g fill="none" stroke="#a8a7d2" stroke-opacity="0.4" stroke-width="1">
+    <circle cx="160" cy="160" r="112"/>
+    <path d="M160 24V64M160 256V296M24 160H64M256 160H296" stroke-dasharray="2 5"/>
+  </g>
+  <circle cx="160" cy="160" r="2.5" fill="#a8a7d2" fill-opacity="0.7"/>
+</svg>
