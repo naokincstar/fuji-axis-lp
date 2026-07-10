@@ -4,10 +4,10 @@ window.FA_I18N = {
   "ja": {
     "meta": {
       "lang": "ja",
-      "title": "富士アクシス株式会社 | テクニカルコンサルティング｜素材技術を製品採用へ",
-      "description": "富士アクシス株式会社は、電子機器・デバイス領域を中心に、素材技術と製品開発をつなぎ、RFQ対応から試作・評価、量産立ち上げを見据えた技術提案まで支援するテクニカルコンサルティング会社です。",
+      "title": "富士アクシス株式会社 | テクニカルコンサルティング｜素材技術・製造技術を製品採用へ",
+      "description": "富士アクシス株式会社は、電子機器・デバイス領域を中心に、素材技術・製造技術と製品開発をつなぎ、RFQ対応から試作・評価、量産立ち上げを見据えた技術提案まで支援するテクニカルコンサルティング会社です。",
       "ogTitle": "富士アクシス株式会社 | テクニカルコンサルティング",
-      "ogDescription": "電子機器・デバイス領域を中心に、素材技術と製品開発をつなぎ、RFQ対応から量産立ち上げまでを見据えた技術提案を支援します。"
+      "ogDescription": "電子機器・デバイス領域を中心に、素材技術・製造技術と製品開発をつなぎ、RFQ対応から量産立ち上げまでを見据えた技術提案を支援します。"
     },
     "brand": {
       "name": "富士アクシス株式会社",
@@ -36,8 +36,8 @@ window.FA_I18N = {
     },
     "hero": {
       "eyebrow": "Technical Consulting｜電子機器・デバイス領域",
-      "title": "素材技術を、製品に\n採用される提案へ。",
-      "subtitle": "富士アクシス株式会社は、電子機器・デバイス領域を中心に、素材技術と製品開発をつなぎ、RFQ対応から試作・評価、量産立ち上げを見据えた技術提案まで支援するテクニカルコンサルティング会社です。",
+      "title": "素材技術と製造技術を、\n製品に採用される提案へ。",
+      "subtitle": "富士アクシス株式会社は、電子機器・デバイス領域を中心に、素材技術・製造技術と製品開発をつなぎ、RFQ対応から試作・評価、量産立ち上げを見据えた技術提案まで支援するテクニカルコンサルティング会社です。",
       "tags": [
         "RFQ Support",
         "Prototype & Evaluation",
@@ -50,7 +50,7 @@ window.FA_I18N = {
     "services": {
       "eyebrow": "Services",
       "title": "サービス",
-      "intro": "素材技術が製品に採用されるまでの各フェーズを、技術と実務の両面から支援します。",
+      "intro": "素材技術・製造技術が製品に採用されるまでの各フェーズを、技術と実務の両面から支援します。",
       "items": [
         {
           "title": "RFQ対応支援",
@@ -77,7 +77,7 @@ window.FA_I18N = {
       "items": [
         {
           "title": "約40年の外装・機構設計経験",
-          "desc": "代表は、ThinkPadをはじめとするPC、スマートフォン、タブレット、スタイラス等の外装・機構設計に長年従事してきました。設計、素材選定、試作、量産化の現場を理解しています。"
+          "desc": "代表は、ThinkPadをはじめとするPC、タブレット、スタイラス等の外装・機構設計に長年従事してきました。設計、素材選定、試作、量産化の現場を理解しています。"
         },
         {
           "title": "RFQから量産立ち上げまでを見据えた技術理解",
@@ -108,12 +108,12 @@ window.FA_I18N = {
     "representative": {
       "eyebrow": "Representative",
       "title": "代表者",
-      "message": "素材技術が製品に採用されるまでには、仕様、試作、評価、QCD、量産性のすり合わせが欠かせません。富士アクシスは、電子機器・デバイス領域における外装・機構設計の経験をもとに、素材を持つ企業と製品開発を行うメーカーの橋渡しを支援します。",
+      "message": "素材技術・製造技術が製品に採用されるまでには、仕様、試作、評価、QCD、量産性のすり合わせが欠かせません。富士アクシスは、電子機器・デバイス領域における外装・機構設計の経験をもとに、素材を持つ企業と製品開発を行うメーカーの橋渡しを支援します。",
       "role": "代表取締役社長",
       "tagline": "メカニカル・コンサルティング業務",
       "name": "堀越正太",
       "career_label": "経歴",
-      "career": "IBMおよびLenovo Japanにて、ThinkPadをはじめとするPC・スマートフォン・タブレット・スタイラス等の外装・機構設計に従事。約40年にわたり、電子機器の素材選定、試作、量産化に関わる。",
+      "career": "IBMおよびLenovo Japanにて、ThinkPadをはじめとするPC・タブレット・スタイラス等の外装・機構設計に従事。約40年にわたり、電子機器の素材選定、試作、量産化に関わる。",
       "photo_alt": "富士アクシス株式会社 代表取締役社長 堀越正太のポートレート"
     },
     "cases": {
@@ -121,7 +121,7 @@ window.FA_I18N = {
       "title": "支援事例",
       "intro": "守秘義務に配慮し、企業名・製品名・素材名は伏せて、支援の範囲を抽象的にご紹介します。",
       "items": [
-        "電子機器・デバイス領域における非公開プロジェクトにて、素材技術の提案整理、RFQ対応、試作・評価フェーズの検討を支援。",
+        "電子機器・デバイス領域における非公開プロジェクトにて、素材技術・製造技術の提案整理、RFQ対応、試作・評価フェーズの検討を支援。",
         "外装・機構設計領域における実務経験をもとに、素材メーカーと製品メーカー間の技術コミュニケーションを支援。"
       ],
       "note": "現時点では、実績よりも代表の実務経験と支援範囲によって信頼を担保しています。"
@@ -243,7 +243,7 @@ window.FA_I18N = {
       }
     },
     "footer": {
-      "tagline": "電子機器・デバイス領域を中心に、素材技術と製品開発をつなぐテクニカルコンサルティング。",
+      "tagline": "電子機器・デバイス領域を中心に、素材技術・製造技術と製品開発をつなぐテクニカルコンサルティング。",
       "nav_title": "ナビゲーション",
       "contact_title": "お問い合わせ先",
       "email_label": "メール",
@@ -258,7 +258,7 @@ window.FA_I18N = {
     "meta": {
       "lang": "en",
       "title": "Fuji Axis Ltd. | Technical Consulting | Bringing Material Technologies to Product Adoption",
-      "description": "Fuji Axis Ltd. is a technical consulting firm focused on the electronics and device domain, bridging material technologies and product development to support everything from RFQ response to prototyping and evaluation, and technical proposals with an eye to mass-production launch.",
+      "description": "Fuji Axis Ltd. is a technical consulting firm focused on the electronics and device domain, bridging material and manufacturing technologies with product development to support everything from RFQ response to prototyping and evaluation, and technical proposals with an eye to mass-production launch.",
       "ogTitle": "Fuji Axis Ltd. | Technical Consulting",
       "ogDescription": "Focused on the electronics and device domain, we bridge material technologies and product development, supporting technical proposals from RFQ response through to mass-production launch."
     },
@@ -284,8 +284,8 @@ window.FA_I18N = {
     },
     "hero": {
       "eyebrow": "Technical Consulting | Electronics & Device Domain",
-      "title": "Turning material technologies into proposals adopted by product development teams.",
-      "subtitle": "Fuji Axis Ltd. is a technical consulting firm focused on the electronics and device domain. We bridge material technologies and product development, supporting everything from RFQ response to prototyping and evaluation, and technical proposals with an eye to mass-production launch.",
+      "title": "Turning material and manufacturing technologies into proposals adopted by product development teams.",
+      "subtitle": "Fuji Axis Ltd. is a technical consulting firm focused on the electronics and device domain. We bridge material and manufacturing technologies with product development, supporting everything from RFQ response to prototyping and evaluation, and technical proposals with an eye to mass-production launch.",
       "tags": [
         "RFQ Support",
         "Prototype & Evaluation",
@@ -298,7 +298,7 @@ window.FA_I18N = {
     "services": {
       "eyebrow": "Services",
       "title": "Services",
-      "intro": "We support each phase of bringing a material technology to product adoption, from both a technical and a practical standpoint.",
+      "intro": "We support each phase of bringing material and manufacturing technologies to product adoption, from both a technical and a practical standpoint.",
       "items": [
         {
           "title": "RFQ Response Support",
@@ -325,7 +325,7 @@ window.FA_I18N = {
       "items": [
         {
           "title": "Roughly 40 Years of Enclosure & Mechanical Design Experience",
-          "desc": "The representative has spent many years engaged in the enclosure and mechanical design of PCs including ThinkPad, as well as smartphones, tablets, and styluses. This brings a hands-on understanding of design, material selection, prototyping, and mass production."
+          "desc": "The representative has spent many years engaged in the enclosure and mechanical design of PCs including ThinkPad, as well as tablets and styluses. This brings a hands-on understanding of design, material selection, prototyping, and mass production."
         },
         {
           "title": "Technical Understanding Spanning RFQ to Mass-Production Launch",
@@ -356,12 +356,12 @@ window.FA_I18N = {
     "representative": {
       "eyebrow": "Representative",
       "title": "Representative",
-      "message": "Bringing a material technology to product adoption requires careful alignment of specifications, prototyping, evaluation, QCD, and manufacturability. Drawing on experience in enclosure and mechanical design within the electronics and device domain, Fuji Axis supports the bridge between companies that hold materials and the manufacturers that develop products.",
+      "message": "Bringing material and manufacturing technologies to product adoption requires careful alignment of specifications, prototyping, evaluation, QCD, and manufacturability. Drawing on experience in enclosure and mechanical design within the electronics and device domain, Fuji Axis supports the bridge between companies that hold materials and the manufacturers that develop products.",
       "role": "President & CEO",
       "tagline": "Mechanical Consultant",
       "name": "Seita Horikoshi",
       "career_label": "Career",
-      "career": "Engaged in the enclosure and mechanical design of PCs including ThinkPad, as well as smartphones, tablets, and styluses, at IBM and Lenovo Japan. Over roughly 40 years, involved in material selection, prototyping, and mass production for electronic devices.",
+      "career": "Engaged in the enclosure and mechanical design of PCs including ThinkPad, as well as tablets and styluses, at IBM and Lenovo Japan. Over roughly 40 years, involved in material selection, prototyping, and mass production for electronic devices.",
       "photo_alt": "Portrait of Seita Horikoshi, President & CEO of Fuji Axis Ltd."
     },
     "cases": {
@@ -369,7 +369,7 @@ window.FA_I18N = {
       "title": "Cases",
       "intro": "In consideration of confidentiality obligations, company, product, and material names are withheld, and the scope of support is described in abstract terms.",
       "items": [
-        "On a confidential project in the electronics and device domain, supported the organization of a material technology proposal, RFQ response, and consideration during the prototyping and evaluation phase.",
+        "On a confidential project in the electronics and device domain, supported the organization of material and manufacturing technology proposals, RFQ response, and consideration during the prototyping and evaluation phase.",
         "Drawing on hands-on experience in the enclosure and mechanical design domain, supported technical communication between a material maker and a product maker."
       ],
       "note": "At this stage, trust is grounded in the representative's hands-on experience and scope of support rather than in a track record of results."
@@ -491,7 +491,7 @@ window.FA_I18N = {
       }
     },
     "footer": {
-      "tagline": "Technical consulting that bridges material technologies and product development, centered on the electronics and device domain.",
+      "tagline": "Technical consulting that bridges material and manufacturing technologies with product development, centered on the electronics and device domain.",
       "nav_title": "Navigation",
       "contact_title": "Contact",
       "email_label": "Email",
@@ -510,10 +510,10 @@ window.FA_I18N = {
   "zh": {
     "meta": {
       "lang": "zh-Hans",
-      "title": "Fuji Axis Ltd. | 技术咨询｜让材料技术走向产品采用",
-      "description": "Fuji Axis Ltd. 是一家技术咨询公司，以电子设备与器件领域为核心，连接材料技术与产品开发，从 RFQ 应对到试制·评估，并面向量产导入提供技术提案支援。",
+      "title": "Fuji Axis Ltd. | 技术咨询｜让材料技术与制造技术走向产品采用",
+      "description": "Fuji Axis Ltd. 是一家技术咨询公司，以电子设备与器件领域为核心，连接材料技术、制造技术与产品开发，从 RFQ 应对到试制·评估，并面向量产导入提供技术提案支援。",
       "ogTitle": "Fuji Axis Ltd. | 技术咨询",
-      "ogDescription": "以电子设备与器件领域为核心，连接材料技术与产品开发，从 RFQ 应对到面向量产导入的技术提案，提供全程支援。"
+      "ogDescription": "以电子设备与器件领域为核心，连接材料技术、制造技术与产品开发，从 RFQ 应对到面向量产导入的技术提案，提供全程支援。"
     },
     "brand": {
       "name": "富士アクシス株式会社",
@@ -537,8 +537,8 @@ window.FA_I18N = {
     },
     "hero": {
       "eyebrow": "Technical Consulting｜电子设备与器件领域",
-      "title": "将材料技术转化为能够被\n产品开发采用的技术提案。",
-      "subtitle": "Fuji Axis Ltd. 是一家技术咨询公司，以电子设备与器件领域为核心，连接材料技术与产品开发，从 RFQ 应对到试制·评估，并面向量产导入提供技术提案支援。",
+      "title": "将材料技术与制造技术转化为能够被\n产品开发采用的技术提案。",
+      "subtitle": "Fuji Axis Ltd. 是一家技术咨询公司，以电子设备与器件领域为核心，连接材料技术、制造技术与产品开发，从 RFQ 应对到试制·评估，并面向量产导入提供技术提案支援。",
       "tags": [
         "RFQ Support",
         "Prototype & Evaluation",
@@ -551,7 +551,7 @@ window.FA_I18N = {
     "services": {
       "eyebrow": "Services",
       "title": "服务内容",
-      "intro": "在材料技术被产品采用之前的各个阶段，从技术与实务两方面提供支援。",
+      "intro": "在材料技术与制造技术被产品采用之前的各个阶段，从技术与实务两方面提供支援。",
       "items": [
         {
           "title": "RFQ 应对支援",
@@ -578,7 +578,7 @@ window.FA_I18N = {
       "items": [
         {
           "title": "约 40 年的外装·机构设计经验",
-          "desc": "代表长年从事以 ThinkPad 为代表的 PC、智能手机、平板电脑、触控笔等产品的外装·机构设计，深谙设计、材料选定、试制、量产化的现场实务。"
+          "desc": "代表长年从事以 ThinkPad 为代表的 PC、平板电脑、触控笔等产品的外装·机构设计，深谙设计、材料选定、试制、量产化的现场实务。"
         },
         {
           "title": "贯通 RFQ 至量产导入的技术理解",
@@ -609,12 +609,12 @@ window.FA_I18N = {
     "representative": {
       "eyebrow": "Representative",
       "title": "代表介绍",
-      "message": "材料技术在被产品采用之前，规格、试制、评估、QCD 与量产性的相互磨合不可或缺。Fuji Axis 以电子设备与器件领域的外装·机构设计经验为基础，支援持有材料的企业与从事产品开发的厂商之间的桥梁搭建。",
+      "message": "材料技术与制造技术在被产品采用之前，规格、试制、评估、QCD 与量产性的相互磨合不可或缺。Fuji Axis 以电子设备与器件领域的外装·机构设计经验为基础，支援持有材料的企业与从事产品开发的厂商之间的桥梁搭建。",
       "role": "董事长兼总经理",
       "tagline": "机械咨询业务",
       "name": "堀越正太",
       "career_label": "经历",
-      "career": "曾任职于 IBM 及联想（Lenovo Japan），从事以 ThinkPad 为代表的 PC、智能手机、平板电脑、触控笔等产品的外装·机构设计。约 40 年间，参与电子设备的材料选定、试制与量产化工作。",
+      "career": "曾任职于 IBM 及联想（Lenovo Japan），从事以 ThinkPad 为代表的 PC、平板电脑、触控笔等产品的外装·机构设计。约 40 年间，参与电子设备的材料选定、试制与量产化工作。",
       "photo_alt": "Fuji Axis Ltd. 董事长兼总经理 堀越正太的肖像照"
     },
     "cases": {
@@ -622,7 +622,7 @@ window.FA_I18N = {
       "title": "支援案例",
       "intro": "出于对保密义务的考量，隐去企业名称、产品名称与材料名称，仅以抽象方式介绍支援的范围。",
       "items": [
-        "在电子设备与器件领域的非公开项目中，支援材料技术的提案梳理、RFQ 应对，以及试制·评估阶段的探讨。",
+        "在电子设备与器件领域的非公开项目中，支援材料技术与制造技术的提案梳理、RFQ 应对，以及试制·评估阶段的探讨。",
         "基于外装·机构设计领域的实务经验，支援材料厂商与产品厂商之间的技术沟通。"
       ],
       "note": "现阶段，相较于过往业绩，我们更倚重代表的实务经验与支援范围来建立信任。"
@@ -744,7 +744,7 @@ window.FA_I18N = {
       }
     },
     "footer": {
-      "tagline": "以电子设备与器件领域为核心，连接材料技术与产品开发的技术咨询。",
+      "tagline": "以电子设备与器件领域为核心，连接材料技术、制造技术与产品开发的技术咨询。",
       "nav_title": "导航",
       "contact_title": "联系方式",
       "email_label": "邮箱",

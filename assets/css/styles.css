@@ -27,7 +27,7 @@
   --font-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
   --font-latin: "Inter", system-ui, sans-serif;
 
-  --fs-hero: clamp(2rem, 1.2rem + 2.2vw, 2.6rem);
+  --fs-hero: clamp(1.65rem, 1.1rem + 2.3vw, 2.6rem);
   --fs-h2: clamp(1.65rem, 1.3rem + 1.4vw, 2.35rem);
   --fs-h3: clamp(1.15rem, 1.05rem + 0.4vw, 1.32rem);
   --fs-lead: clamp(1rem, 0.95rem + 0.35vw, 1.15rem);
@@ -89,8 +89,56 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .container--narrow { max-width: 860px; }
 
 main { counter-reset: sec; }
-.section { padding-block: var(--section-y); }
-.section--alt { background: var(--c-surface-alt); }
+.section {
+  position: relative;
+  isolation: isolate; /* keep the kanji watermark (z-index:-1) inside this section */
+  overflow: hidden;
+  padding-block: var(--section-y);
+}
+/* seigaiha (blue-ocean-wave) drafting pattern on alternating sections */
+.section--alt {
+  background-color: var(--c-surface-alt);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Crect width='56' height='56' fill='%23f6f6f2'/%3E%3Cg fill='%23f6f6f2' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='0' r='27.5'/%3E%3Ccircle cx='56' cy='0' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='0' r='18.3'/%3E%3Ccircle cx='0' cy='0' r='9.2'/%3E%3Ccircle cx='56' cy='0' r='18.3'/%3E%3Ccircle cx='56' cy='0' r='9.2'/%3E%3C/g%3E%3Cg fill='%23f6f6f2' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='28' cy='28' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='28' cy='28' r='18.3'/%3E%3Ccircle cx='28' cy='28' r='9.2'/%3E%3C/g%3E%3Cg fill='%23f6f6f2' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='56' r='27.5'/%3E%3Ccircle cx='56' cy='56' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='56' r='18.3'/%3E%3Ccircle cx='0' cy='56' r='9.2'/%3E%3Ccircle cx='56' cy='56' r='18.3'/%3E%3Ccircle cx='56' cy='56' r='9.2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 76px 76px;
+}
+
+/* ---------- Global fixed background: drafting sheet + contours + datum orbits ---------- */
+.bg-art {
+  position: fixed;
+  inset: -48px 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.bg-art svg { width: 100%; height: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .bg-art svg { animation: bg-drift 90s ease-in-out infinite alternate; }
+}
+@keyframes bg-drift {
+  from { transform: translateY(0); }
+  to { transform: translateY(-44px); }
+}
+
+/* ---------- Giant mincho kanji watermarks ---------- */
+.section__kanji {
+  position: absolute;
+  z-index: -1;
+  top: clamp(0.5rem, 3vw, 2.5rem);
+  right: clamp(-1.5rem, 1vw, 3rem);
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(150px, 24vw, 320px);
+  line-height: 0.95;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(22, 24, 31, 0.1);
+  user-select: none;
+  pointer-events: none;
+}
+@supports not (-webkit-text-stroke: 1px black) {
+  .section__kanji { color: rgba(22, 24, 31, 0.05); }
+}
+@media (max-width: 640px) {
+  .section__kanji { font-size: 128px; -webkit-text-stroke-color: rgba(22, 24, 31, 0.08); }
+}
 
 /* Section heads: numbered, ruled — like drawing sheet titles */
 .section__head { margin-bottom: clamp(2.4rem, 5vw, 4rem); }
@@ -319,7 +367,7 @@ main { counter-reset: sec; }
 /* ---------- Hero — drawing sheet ---------- */
 .hero {
   position: relative;
-  background: var(--c-bg);
+  background: transparent; /* let the fixed drafting-sheet layer show through */
   padding-top: clamp(3.5rem, 7vw, 5.5rem);
   overflow: hidden;
 }
@@ -530,8 +578,14 @@ main { counter-reset: sec; }
 
 /* ---------- Representative — the ink band ---------- */
 #representative {
-  background: var(--c-band);
+  background-color: var(--c-band);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Crect width='56' height='56' fill='%2315171e'/%3E%3Cg fill='%2315171e' stroke='rgba(255,255,255,0.05)'%3E%3Ccircle cx='0' cy='0' r='27.5'/%3E%3Ccircle cx='56' cy='0' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(255,255,255,0.05)'%3E%3Ccircle cx='0' cy='0' r='18.3'/%3E%3Ccircle cx='0' cy='0' r='9.2'/%3E%3Ccircle cx='56' cy='0' r='18.3'/%3E%3Ccircle cx='56' cy='0' r='9.2'/%3E%3C/g%3E%3Cg fill='%2315171e' stroke='rgba(255,255,255,0.05)'%3E%3Ccircle cx='28' cy='28' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(255,255,255,0.05)'%3E%3Ccircle cx='28' cy='28' r='18.3'/%3E%3Ccircle cx='28' cy='28' r='9.2'/%3E%3C/g%3E%3Cg fill='%2315171e' stroke='rgba(255,255,255,0.05)'%3E%3Ccircle cx='0' cy='56' r='27.5'/%3E%3Ccircle cx='56' cy='56' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(255,255,255,0.05)'%3E%3Ccircle cx='0' cy='56' r='18.3'/%3E%3Ccircle cx='0' cy='56' r='9.2'/%3E%3Ccircle cx='56' cy='56' r='18.3'/%3E%3Ccircle cx='56' cy='56' r='9.2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 76px 76px;
   color: rgba(255, 255, 255, 0.75);
+}
+#representative .section__kanji { -webkit-text-stroke-color: rgba(255, 255, 255, 0.11); }
+@supports not (-webkit-text-stroke: 1px black) {
+  #representative .section__kanji { color: rgba(255, 255, 255, 0.055); }
 }
 #representative .section__eyebrow { color: rgba(255, 255, 255, 0.5); }
 #representative .section__eyebrow::before { color: var(--c-purple-tint); }
@@ -722,7 +776,11 @@ main { counter-reset: sec; }
 }
 
 /* ---------- Contact ---------- */
-.section--contact { background: var(--c-surface-alt); }
+.section--contact {
+  background-color: var(--c-surface-alt);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Crect width='56' height='56' fill='%23f6f6f2'/%3E%3Cg fill='%23f6f6f2' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='0' r='27.5'/%3E%3Ccircle cx='56' cy='0' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='0' r='18.3'/%3E%3Ccircle cx='0' cy='0' r='9.2'/%3E%3Ccircle cx='56' cy='0' r='18.3'/%3E%3Ccircle cx='56' cy='0' r='9.2'/%3E%3C/g%3E%3Cg fill='%23f6f6f2' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='28' cy='28' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='28' cy='28' r='18.3'/%3E%3Ccircle cx='28' cy='28' r='9.2'/%3E%3C/g%3E%3Cg fill='%23f6f6f2' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='56' r='27.5'/%3E%3Ccircle cx='56' cy='56' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(22,24,31,0.065)'%3E%3Ccircle cx='0' cy='56' r='18.3'/%3E%3Ccircle cx='0' cy='56' r='9.2'/%3E%3Ccircle cx='56' cy='56' r='18.3'/%3E%3Ccircle cx='56' cy='56' r='9.2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 76px 76px;
+}
 .contact-notice {
   max-width: 760px;
   margin: 0 auto clamp(2rem, 4vw, 3rem);
@@ -797,7 +855,9 @@ main { counter-reset: sec; }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: var(--c-band);
+  background-color: var(--c-band);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Crect width='56' height='56' fill='%2315171e'/%3E%3Cg fill='%2315171e' stroke='rgba(255,255,255,0.04)'%3E%3Ccircle cx='0' cy='0' r='27.5'/%3E%3Ccircle cx='56' cy='0' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(255,255,255,0.04)'%3E%3Ccircle cx='0' cy='0' r='18.3'/%3E%3Ccircle cx='0' cy='0' r='9.2'/%3E%3Ccircle cx='56' cy='0' r='18.3'/%3E%3Ccircle cx='56' cy='0' r='9.2'/%3E%3C/g%3E%3Cg fill='%2315171e' stroke='rgba(255,255,255,0.04)'%3E%3Ccircle cx='28' cy='28' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(255,255,255,0.04)'%3E%3Ccircle cx='28' cy='28' r='18.3'/%3E%3Ccircle cx='28' cy='28' r='9.2'/%3E%3C/g%3E%3Cg fill='%2315171e' stroke='rgba(255,255,255,0.04)'%3E%3Ccircle cx='0' cy='56' r='27.5'/%3E%3Ccircle cx='56' cy='56' r='27.5'/%3E%3C/g%3E%3Cg fill='none' stroke='rgba(255,255,255,0.04)'%3E%3Ccircle cx='0' cy='56' r='18.3'/%3E%3Ccircle cx='0' cy='56' r='9.2'/%3E%3Ccircle cx='56' cy='56' r='18.3'/%3E%3Ccircle cx='56' cy='56' r='9.2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 76px 76px;
   color: rgba(255, 255, 255, 0.72);
   padding-top: clamp(3rem, 6vw, 4.5rem);
 }
